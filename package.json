@@ -18,7 +18,7 @@
     "googleapis": "^155.0.0",
     "gtag": "^1.0.1",
     "lucide-react": "^0.537.0",
-    "next": "15.3.4",
+    "next": "15.3.8",
     "react": "^19.0.0",
     "react-countup": "^6.5.3",
     "react-dom": "^19.0.0",
